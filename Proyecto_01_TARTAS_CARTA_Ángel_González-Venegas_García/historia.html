@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HISTORIA</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        .pagina-secundaria {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .contenido-seccion {
+            margin-top: 40px;
+        }
+        
+        .contenido-seccion h1 {
+            text-align: center;
+            font-size: 2.8rem;
+            color: #8b4513;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .contenido-seccion h1:after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background: #e8d5c4;
+            margin: 15px auto;
+        }
+        
+        .historia-contenedor {
+            display: flex;
+            flex-direction: column;
+            gap: 60px;
+        }
+        
+        .historia-descripcion {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .historia-descripcion.invertido {
+            flex-direction: row-reverse;
+        }
+        
+        .historia-texto {
+            flex: 1;
+        }
+        
+        .historia-texto h2 {
+            color: #8b4513;
+            font-family: "Bricolage Grotesque", sans-serif;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        .historia-texto p {
+            margin-bottom: 15px;
+            line-height: 1.7;
+            font-family: "Bricolage Grotesque", sans-serif;
+            color: #5a3921;
+        }
+        
+        .historia-imagen {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .historia-imagen img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .historia-imagen:hover img {
+            transform: scale(1.05);
+        }
+        
+        .mision-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .mision, .vision {
+            background: #f9f5f0;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-left: 4px solid #8b4513;
+        }
+        
+        .mision h3, .vision h3 {
+            color: #8b4513;
+            font-family: "Bricolage Grotesque", sans-serif;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .valores {
+            margin-top: 50px;
+            text-align: center;
+        }
+        
+        .valores h2 {
+            color: #8b4513;
+            font-family: "Bricolage Grotesque", sans-serif;
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+        
+        .valores-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .valor-descripcion {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        
+        .valor-descripcion:hover {
+            transform: translateY(-5px);
+        }
+        
+        .valor-descripcion i {
+            font-size: 2.5rem;
+            color: #8b4513;
+            margin-bottom: 15px;
+        }
+        
+        .valor-descripcion h4 {
+            color: #5a3921;
+            margin-bottom: 10px;
+        }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="encabezado">
+      <div class="navegacion">
+        <table>
+          <tr>
+            <td><a href="historia.html">Nuestra Historia</a></td>
+            <td><a href="productos.html">Productos</a></td>
+            <td><a href="noticias.html">Noticias</a></td>
+            <td>
+              <a href="index.html"
+                ><img
+                  src="Images/logo_negro.png"
+                  alt="Logo"
+                  class="imagen_logo"
+              /></a>
+            </td>
+            <td><a href="index.html#contacto">Contacto y encargos</a></td>
+            <td></td>
+            <td>
+              <div class="redes">
+                <a href="https://instagram.com" target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://facebook.com" target="_blank"
+                  ><i class="fab fa-facebook"></i
+                ></a>
+                <a href="https://x.com" target="_blank"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </header>
+
+    <main class="pagina-secundaria">
+      <section class="contenido-seccion">
+        <h1>NUESTRA HISTORIA</h1>
+        
+        <div class="historia-contenedor">
+
+          <!-- Primero historia -->
+          <div class="historia-descripcion">
+            <div class="historia-texto">
+              <h2>Nuestros Comienzos</h2>
+              <p>
+                Pastelería T-ARTAS se define como una empresa 100% familiar, que pasa por el reto de crecer, manteniendo los valores de tradición y cercanía con el cliente, renovando la pastelería y bollería más tradicional sin perder su esencia.
+              </p>
+              <p>
+                Todo comenzó en 1985 en un pequeño local del Albayzín, donde Ángel González, nuestro fundador, horneaba sus primeras tartas siguiendo recetas transmitidas por su abuela. Con solo un horno tradicional y mucha pasión, empezó a ganarse la confianza del vecindario.
+              </p>
+            </div>
+            <div class="historia-imagen">
+              <img src="Images/historia1.png" alt="historia1">
+            </div>
+          </div>
+          
+          <!-- Segundo historia -->
+          <div class="historia-descripcion invertido">
+            <div class="historia-texto">
+              <h2>Expansión y Tradición</h2>
+              <p>
+                De aquel pequeño local en el Albayzín hemos pasado a tener tres establecimientos en Granada, pero nuestro corazón sigue estando en aquel primer horno donde todo comenzó. Seguimos utilizando las mismas técnicas artesanales, los mismos ingredientes de calidad y el mismo amor por el detalle.
+              </p>
+              <p>
+                Hoy, la segunda generación de la familia se ha incorporado al negocio, trayendo nuevas ideas mientras mantiene viva la esencia que ha hecho de T-ARTAS un referente en la pastelería granadina.
+              </p>
+            </div>
+            <div class="historia-imagen">
+              <img src="Images/historia2.png" alt="historia2">
+            </div>
+          </div>
+        </div>
+        
+        <!-- Cuento -->
+        <div class="mision-vision">
+          <div class="mision">
+            <h3>Nuestra Misión</h3>
+            <p>Crear experiencias dulces inolvidables a través de productos artesanales de la más alta calidad, manteniendo vivas las recetas tradicionales granadinas mientras innovamos con respeto por nuestra herencia gastronómica.</p>
+          </div>
+          <div class="vision">
+            <h3>Nuestra Visión</h3>
+            <p>Ser reconocidos como el referente de pastelería tradicional granadina, expandiendo nuestro legado familiar mientras mantenemos la esencia artesanal que nos define desde 1985.</p>
+          </div>
+        </div>
+        
+        <!-- Valores -->
+        <div class="valores">
+          <h2>Nuestros Valores</h2>
+          <div class="valores-grid">
+            <div class="valor-descripcion">
+              <i class="fas fa-heart"></i>
+              <h4>Pasión</h4>
+              <p>Amor por lo que hacemos, en cada producto que elaboramos.</p>
+            </div>
+            <div class="valor-descripcion">
+              <i class="fas fa-history"></i>
+              <h4>Tradición</h4>
+              <p>Respeto por las recetas y técnicas que han perdurado generaciones.</p>
+            </div>
+            <div class="valor-descripcion">
+              <i class="fas fa-star"></i>
+              <h4>Calidad</h4>
+              <p>Compromiso con los mejores ingredientes y procesos artesanales.</p>
+            </div>
+            <div class="valor-descripcion">
+              <i class="fas fa-users"></i>
+              <h4>Familia</h4>
+              <p>Trato cercano y ambiente familiar con clientes y empleados.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER  -->
+    <footer class="pie-pagina-completo">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>CONTACTO</h3>
+                <div class="info-contacto">
+                    <p><i class="fas fa-envelope"></i> info@tartasdecomer.com</p>
+                    <p><i class="fas fa-phone"></i> +34 123 456 789</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Granada, España</p>
+                </div>
+            </div>
+            
+            <div class="columna-footer">
+                <h3>HORARIO</h3>
+                <p>Lunes a Viernes: 9:00 - 20:00</p>
+                <p>Sábados: 10:00 - 18:00</p>
+                <p>Domingos: Cerrado</p>
+            </div>
+            <div class="columna-footer">
+                <img src="Images/logo_blanco.png" alt="T-Artas" class="logo-footer">
+            </div>
+            <div class="columna-footer">
+                <h3>T-ARTAS DE COMER</h3>
+                <p class="eslogan">Alta Repostería de Granada</p>
+                <p>Elaboramos tartas artesanales con ingredientes de primera calidad.</p>
+            </div>
+            
+            <div class="columna-footer">
+                <h3>ENCARGOS</h3>
+                <p>Realizamos encargos especiales para eventos, celebraciones y regalos.</p>
+                <p>Consulta disponibilidad con 48h de antelación.</p>
+            </div>
+        </div>
+        
+        <div class="derechos-autor">
+            <p>T-Artas de Comer © 2025 | Todos los derechos reservados</p>
+        </div>
+    </footer>
+  </body>
+</html>

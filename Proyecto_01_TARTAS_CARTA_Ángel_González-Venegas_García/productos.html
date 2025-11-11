@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta nombre="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PRODUCTOS</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f5f0;
+            color: #5a3921;
+            line-height: 1.6;
+            padding-top: 90px;
+        }
+        
+        .bloque {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .titulodiv {
+            text-align: center;
+            margin-top: 80px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(8px);
+            background-color: rgba(255, 255, 255, 0.7);
+            width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 90px;
+            padding: 15px 0;
+            border-bottom: 2px solid #e8d5c4;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #8b4513;
+        }
+        
+        .categorias {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        
+        .categoria-btn {
+            background-color: #e8d5c4;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: #5a3921;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .categoria-btn:hover {
+            background-color: #d4b896;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        
+        .categoria-btn.active {
+            background-color: #8b4513;
+            color: white;
+        }
+        
+        .productos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        
+        .producto-tarjeta {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .producto-tarjeta:hover {
+            transform: translateY(-5px);
+        }
+        
+        .producto-imagen {
+            height: 200px;
+            background-color: #f0e6db;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #a67c52;
+            font-size: 1.2rem;
+        }
+        .producto-imagen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        .producto-info {
+            padding: 20px;
+        }
+        
+        .producto-nombre {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #5a3921;
+        }
+        
+        .producto-descripcion {
+            color: #7a5c3c;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+        
+        .producto-precio {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #8b4513;
+        }
+        
+        .categoria-label {
+            display: inline-block;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="encabezado">
+      <div class="navegacion">
+        <table>
+          <tr>
+            <td><a href="historia.html">Nuestra Historia</a></td>
+            <td><a href="productos.html">Productos</a></td>
+            <td><a href="noticias.html">Noticias</a></td>
+            <td>
+              <a href="index.html"
+                ><img
+                  src="Images/logo_negro.png"
+                  alt="Logo"
+                  class="imagen_logo"
+              /></a>
+            </td>
+            <td><a href="index.html#contacto">Contacto y encargos</a></td>
+            <td></td>
+            <td>
+              <div class="redes">
+                <a href="https://instagram.com" target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://facebook.com" target="_blank"
+                  ><i class="fab fa-facebook"></i
+                ></a>
+                <a href="https://x.com" target="_blank"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </header>
+    <div class="bloque">
+        <div class="titulodiv">
+            <h1>Nuestros Productos</h1>
+        </div>
+
+    <div class="categorias">
+        <label for="todo" class="categoria-label">
+            <button class="categoria-btn active">TODO</button>
+        </label>
+        
+        <label for="pasteleria" class="categoria-label">
+            <button class="categoria-btn">PASTELERÍA</button>
+        </label>
+        
+        <label for="bolleria" class="categoria-label">
+            <button class="categoria-btn">BOLLERÍA</button>
+        </label>
+        
+        <label for="empanadas" class="categoria-label">
+            <button class="categoria-btn">EMPANADAS</button>
+        </label>
+    </div>
+
+        
+        <div class="productos-grid">
+    <!-- Pastelería -->
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/tartadechocolate.jpg" alt="Tarta de Chocolate">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Tarta de Chocolate</h3>
+            <p class="producto-descripcion">Deliciosa tarta con base de bizcocho de chocolate y crema belga.</p>
+            <p class="producto-precio">$24.00</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/tartadequeso.jpg" alt="Tarta de Queso">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Tarta de Queso New York</h3>
+            <p class="producto-descripcion">Cremosa tarta de queso con base de galleta y mermelada de frutos rojos.</p>
+            <p class="producto-precio">$26.50</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/tartadezanahoria.jpg" alt="Tarta de Zanahoria">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Tarta de Zanahoria</h3>
+            <p class="producto-descripcion">Bizcocho esponjoso de zanahoria con frosting de queso crema y nueces.</p>
+            <p class="producto-precio">$22.00</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/tartadelimon.jpg" alt="Tarta de Limón">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Tarta de Limón Merengada</h3>
+            <p class="producto-descripcion">Base crujiente, crema de limón natural y merengue italiano tostado.</p>
+            <p class="producto-precio">$20.50</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/redvelvet.jpg" alt="Tarta Red Velvet">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Red Velvet</h3>
+            <p class="producto-descripcion">Bizcocho aterciopelado de color rojo con frosting de queso crema.</p>
+            <p class="producto-precio">$28.00</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/tresleches.jpg" alt="Tarta de Tres Leches">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Tres Leches</h3>
+            <p class="producto-descripcion">Bizcocho empapado en mezcla de tres leches y crema batida.</p>
+            <p class="producto-precio">$19.50</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/manzana.jpg" alt="Tarta de Manzana">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Tarta de Manzana Casera</h3>
+            <p class="producto-descripcion">Manzanas caramelizadas sobre masa quebrada, estilo tradicional.</p>
+            <p class="producto-precio">$18.00</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/tartafresa.jpg" alt="Tarta de Fresa">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Tarta de Fresa y Nata</h3>
+            <p class="producto-descripcion">Fresas frescas sobre crema pastelera y base de bizcocho vainilla.</p>
+            <p class="producto-precio">$23.50</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/tartacoco.jpg" alt="Tarta de Coco">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Tarta de Coco y Lima</h3>
+            <p class="producto-descripcion">Combinación tropical de coco rallado y toque cítrico de lima.</p>
+            <p class="producto-precio">$21.00</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta pasteleria">
+        <div class="producto-imagen">
+            <img src="Images/tartaopera.jpg" alt="Tarta Opera">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Ópera</h3>
+            <p class="producto-descripcion">Capas de bizcocho de almendra, café y chocolate, glaseado espejo.</p>
+            <p class="producto-precio">$30.00</p>
+        </div>
+    </div>
+    
+    <!-- Bolleria -->
+    <div class="producto-tarjeta bolleria">
+        <div class="producto-imagen">
+            <img src="Images/croissant.jpg" alt="Croissant">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Croissant Artesanal</h3>
+            <p class="producto-descripcion">Crujiente por fuera y suave por dentro, recién horneado cada mañana.</p>
+            <p class="producto-precio">$3.50</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta bolleria">
+        <div class="producto-imagen">
+            <img src="Images/napolitana.jpg" alt="Napolitana">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Napolitana de Chocolate</h3>
+            <p class="producto-descripcion">Hojaldre relleno de chocolate belga de primera calidad.</p>
+            <p class="producto-precio">$4.20</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta bolleria">
+        <div class="producto-imagen">
+            <img src="Images/Palmera.jpg" alt="Palmera">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Palmera de Hojaldre</h3>
+            <p class="producto-descripcion">Crujiente hojaldre con azúcar glass, perfecta para el desayuno.</p>
+            <p class="producto-precio">$3.80</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta bolleria">
+        <div class="producto-imagen">
+            <img src="Images/donut.jpg" alt="Donut">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Donut Glaseado</h3>
+            <p class="producto-descripcion">Esponjoso donut cubierto con glaseado brillante de varios sabores.</p>
+            <p class="producto-precio">$2.50</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta bolleria">
+        <div class="producto-imagen">
+            <img src="Images/magdalena.jpg" alt="Magdalena">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Magdalena Casera</h3>
+            <p class="producto-descripcion">Clásica magdalena esponjosa con toque de limón, elaborada al momento.</p>
+            <p class="producto-precio">$1.80</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta bolleria">
+        <div class="producto-imagen">
+            <img src="Images/ensaimada.jpg" alt="Ensaimada">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Ensaimada Mallorquina</h3>
+            <p class="producto-descripcion">Masa fermentada en espiral, ligera y esponjosa, con azúcar glass.</p>
+            <p class="producto-precio">$4.50</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta bolleria">
+        <div class="producto-imagen">
+            <img src="Images/panleche.jpg" alt="Pan de Leche">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Pan de Leche</h3>
+            <p class="producto-descripcion">Bollo suave y esponjoso con sabor a leche, perfecto para meriendas.</p>
+            <p class="producto-precio">$2.20</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta bolleria">
+        <div class="producto-imagen">
+            <img src="Images/croissantdealmendra.jpg" alt="Cruasan de Almendra">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Cruasán de Almendra</h3>
+            <p class="producto-descripcion">Cruasán relleno de crema de almendra y espolvoreado con azúcar glass.</p>
+            <p class="producto-precio">$4.80</p>
+        </div>
+    </div>
+    
+    <!-- Empanadas -->
+    <div class="producto-tarjeta empanadas">
+        <div class="producto-imagen">
+            <img src="Images/empanadasdecarne.png" alt="Empanada Carne">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Empanada de Carne</h3>
+            <p class="producto-descripcion">Carne picada sazonada con cebolla, pimiento y especias tradicionales.</p>
+            <p class="producto-precio">$5.50</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta empanadas">
+        <div class="producto-imagen">
+            <img src="Images/empanadadepollo.jpg" alt="Empanada Pollo">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Empanada de Pollo</h3>
+            <p class="producto-descripcion">Pollo desmenuzado con cebolla, pimiento y un toque de comino.</p>
+            <p class="producto-precio">$5.20</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta empanadas">
+        <div class="producto-imagen">
+            <img src="Images/empanadaatun.jpg" alt="Empanada Atún">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Empanada de Atún</h3>
+            <p class="producto-descripcion">Atún con tomate, cebolla y pimiento rojo, masa casera crujiente.</p>
+            <p class="producto-precio">$5.00</p>
+        </div>
+    </div>
+    
+    <div class="producto-tarjeta empanadas">
+        <div class="producto-imagen">
+            <img src="Images/empanadadeverduras.jpg" alt="Empanada Verdura">
+        </div>
+        <div class="producto-info">
+            <h3 class="producto-nombre">Empanada de Verdura</h3>
+            <p class="producto-descripcion">Mezcla de espinacas, champiñones y queso, opción vegetariana.</p>
+            <p class="producto-precio">$4.80</p>
+        </div>
+    </div>
+</div>
+
+        <!-- FOOTER  -->
+    <footer class="pie-pagina-completo">
+        <div class="contenedor-footer">
+            <div class="columna-footer">
+                <h3>CONTACTO</h3>
+                <div class="info-contacto">
+                    <p><i class="fas fa-envelope"></i> info@tartasdecomer.com</p>
+                    <p><i class="fas fa-phone"></i> +34 123 456 789</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Granada, España</p>
+                </div>
+            </div>
+            
+            <div class="columna-footer">
+                <h3>HORARIO</h3>
+                <p>Lunes a Viernes: 9:00 - 20:00</p>
+                <p>Sábados: 10:00 - 18:00</p>
+                <p>Domingos: Cerrado</p>
+            </div>
+            <div class="columna-footer">
+                <img src="Images/logo_blanco.png" alt="T-Artas" class="logo-footer">
+            </div>
+            <div class="columna-footer">
+                <h3>T-ARTAS DE COMER</h3>
+                <p class="eslogan">Alta Repostería de Granada</p>
+                <p>Elaboramos tartas artesanales con ingredientes de primera calidad.</p>
+            </div>
+            
+            <div class="columna-footer">
+                <h3>ENCARGOS</h3>
+                <p>Realizamos encargos especiales para eventos, celebraciones y regalos.</p>
+                <p>Consulta disponibilidad con 48h de antelación.</p>
+            </div>
+        </div>
+        
+        <div class="derechos-autor">
+            <p>T-Artas de Comer © 2025 | Todos los derechos reservados</p>
+        </div>
+    </footer>
+  </body>
+</html>
